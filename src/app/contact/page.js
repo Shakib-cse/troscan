@@ -15,7 +15,7 @@ export default function Contact() {
         {/* Heading */}
           <ScrollFadeIn delay={0.2}>
         <h1 className="text-[40px] md:text-[60px] xl:text-[96px] md:max-w-xl xl:max-w-4xl text-center leading-tight md:leading-none mx-auto mb-5 md:mb-20">
-          Let's Bring Your Vision to Life
+          Let&apos;s Bring Your Vision to Life
         </h1>
           </ScrollFadeIn>
 
